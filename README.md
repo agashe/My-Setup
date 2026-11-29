@@ -28,9 +28,13 @@ sudo apt install gnote gedit nautilus gnome-terminal
 
 * Chrome browser
 
-```
-sudo apt install google-chrome-stable
-```
+Download the `.deb` file from Chrome website.
+
+
+* Anydesk
+
+Download the `.deb` file from Anydesk website.
+
 
 * GIMP
 
